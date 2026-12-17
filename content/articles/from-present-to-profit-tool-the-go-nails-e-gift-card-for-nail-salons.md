@@ -4,7 +4,7 @@ slug: "from-present-to-profit-tool-the-go-nails-e-gift-card-for-nail-salons"
 excerpt: "A gift for the customer can also be an asset for the salon: digital gift cards support cash flow, repeat visits and fresh word-of-mouth business."
 category: "finance-economy"
 date: "2026-11-23"
-coverImage: "/images/go-nails-e-gift-card-b2b.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 imageCredit: ""
 ---

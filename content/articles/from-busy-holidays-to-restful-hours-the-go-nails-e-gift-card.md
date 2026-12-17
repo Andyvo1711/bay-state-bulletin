@@ -4,7 +4,7 @@ slug: "from-busy-holidays-to-restful-hours-the-go-nails-e-gift-card"
 excerpt: "Offer a restful hour of beauty and self-care, a gentle solution for anyone struggling to choose a gift."
 category: "finance-economy"
 date: "2026-12-17"
-coverImage: "/images/go-nails-e-gift-card-b2c.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: ""
 ---
