@@ -15,6 +15,8 @@ Finding a present for someone who wants for little means balancing personal and 
 
 The Go Nails E-Gift Card, a digital gift card for the nail salon, strikes that balance.
 
+Summer may seem early for holiday shopping, but a little planning now can make the year-end season feel much lighter.
+
 ## Room to Slow Down
 
 A pedicure with feet up or a careful manicure invites anyone to breathe for a while.
